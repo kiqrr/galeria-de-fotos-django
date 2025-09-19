@@ -16,9 +16,12 @@
   <div class="container mx-auto flex items-center justify-between p-4">
     
     <!-- Logo / título -->
-    <h1 class="text-2xl font-bold flex items-center gap-2">
-      <i data-feather="image"></i> Galeria de Fotos 👌
-    </h1>
+     <a href="{% url 'home' %}">
+      <h1 class="text-2xl font-bold flex items-center gap-2">
+        <i data-feather="image"></i> Galeria de Fotos 👌
+      </h1>
+     </a>
+    
 
     <!-- Barra de pesquisa -->
     <form method="GET" action="{% url 'photo_search' %}" class="flex-1 max-w-lg mx-6">
@@ -38,8 +41,8 @@
     <nav>
       <ul class="flex gap-4">
         <li><a href="{% url 'home' %}" class="hover:text-green-200">Início</a></li>
-        <li><a href="#" class="hover:text-green-200">Sobre</a></li>
-        <li><a href="#" class="hover:text-green-200">Contato</a></li>
+        <li><a href="{% url 'sobre_nos' %}" class="hover:text-green-200">Sobre</a></li>
+        <li><a href="{% url 'contato' %}" class="hover:text-green-200">Contato</a></li>
       </ul>
     </nav>
   </div>
