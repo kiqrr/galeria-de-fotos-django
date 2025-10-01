@@ -24,7 +24,7 @@
         <div class="p-4">
           <h3 class="text-lg font-bold text-green-700">{{ photo.title }}</h3>
           <p class="text-gray-600 text-sm mt-1">{{ photo.description|truncatechars:100 }}</p>
-          <a href="{% url 'photo_detail' photo.pk %}" class="mt-4 inline-flex items-center px-4 py-2 bg-green-600 text-white rounded-xl shadow hover:bg-green-700 transition">
+          <a href="{% url 'photo_detail' photo.pk %}" class="mt-4 inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700 transition">
             <i data-feather="eye" class="mr-2"></i> Ver detalhes
           </a>
         </div>

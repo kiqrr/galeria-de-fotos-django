@@ -9,28 +9,28 @@
     <!-- Botão Todos -->
     <a href="{% url 'home' %}"
       class="px-4 py-2 rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 
-              {% if not request.GET.categoria %}bg-green-500 text-white{% endif %}">
+              {% if not request.GET.categoria %}bg-blue-500 text-white{% endif %}">
       Todos
     </a>
 
     <!-- Botão Games -->
     <a href="{% url 'home' %}?categoria=games"
       class="px-4 py-2 rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 
-              {% if request.GET.categoria == 'games' %}bg-green-500 text-white{% endif %}">
+              {% if request.GET.categoria == 'games' %}bg-blue-500 text-white{% endif %}">
       Games
     </a>
 
     <!-- Botão Reais -->
     <a href="{% url 'home' %}?categoria=reais"
       class="px-4 py-2 rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 
-              {% if request.GET.categoria == 'reais' %}bg-green-500 text-white{% endif %}">
+              {% if request.GET.categoria == 'reais' %}bg-blue-500 text-white{% endif %}">
       Reais
     </a>
 
     <!-- Botão Anime -->
     <a href="{% url 'home' %}?categoria=anime"
       class="px-4 py-2 rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 
-              {% if request.GET.categoria == 'anime' %}bg-green-500 text-white{% endif %}">
+              {% if request.GET.categoria == 'anime' %}bg-blue-500 text-white{% endif %}">
       Anime
     </a>
   </nav>
@@ -49,7 +49,7 @@
         <div class="p-4">
           <h3 class="text-lg font-bold text-green-700">{{ photo.title }}</h3>
           <p class="text-gray-600 text-sm mt-1">{{ photo.description|truncatechars:100 }}</p>
-          <a href="{% url 'photo_detail' photo.pk %}" class="mt-4 inline-flex items-center px-4 py-2 bg-green-600 text-white rounded-xl shadow hover:bg-green-700 transition">
+          <a href="{% url 'photo_detail' photo.pk %}" class="mt-4 inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-xl shadow hover:bg-blue-700 transition">
             <i data-feather="eye" class="mr-2"></i> Ver detalhes
           </a>
         </div>
